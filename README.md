@@ -26,5 +26,5 @@ An end-to-end Python data analytics and machine learning project built on **260,
 ## Repository Structure
 ```text
 ├── IPL_Data_Analysis.ipynb
-├── deliveries.csv          # Add dataset locally if not committed to Git
+├── dataset_lin : https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020
 └── README.md
