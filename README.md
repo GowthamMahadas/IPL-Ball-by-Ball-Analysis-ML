@@ -24,7 +24,6 @@ An end-to-end Python data analytics and machine learning project built on **260,
 - **Machine Learning** (`scikit-learn`: `StandardScaler`, `KMeans`, `LinearRegression`, `train_test_split`, `mean_absolute_error`, `r2_score`)
 
 ## Repository Structure
-```text
+```dataset_link : https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020
 ├── IPL_Data_Analysis.ipynb
-├── dataset_lin : https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020
-└── README.md
+├── README.md
