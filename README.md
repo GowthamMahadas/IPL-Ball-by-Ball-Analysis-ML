@@ -23,7 +23,11 @@ An end-to-end Python data analytics and machine learning project built on **260,
 - **Visualization** (`matplotlib`, `seaborn`)
 - **Machine Learning** (`scikit-learn`: `StandardScaler`, `KMeans`, `LinearRegression`, `train_test_split`, `mean_absolute_error`, `r2_score`)
 
-## Repository Structure
-```dataset_link : https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020
-├── IPL_Data_Analysis.ipynb
-├── README.md
+## Dataset
+- **Source:** [Kaggle IPL Complete Dataset](https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020)
+- **File Used:** `deliveries.csv` (260,920 ball-by-ball deliveries across 1,095 matches)
+
+## How to Run
+1. Clone the repository and open `IPL_Analysis_Simple-v3.ipynb` in Jupyter Notebook or VS Code.
+2. Download `deliveries.csv` from the [Kaggle IPL Complete Dataset]((https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020)) and place it in the project root directory.
+3. Run all cells sequentially from top to bottom.
